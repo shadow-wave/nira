@@ -1,0 +1,18 @@
+{
+  "name": "NIRA - Kerala Traditional Board Game",
+  "short_name": "NIRA",
+  "description": "Traditional 3-Men Strategy Board Game of Kerala",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0603",
+  "theme_color": "#d49b4b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23542d14' stroke='%23d49b4b' stroke-width='6'/><circle cx='50' cy='50' r='14' fill='%23c92a2a'/></svg>",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
